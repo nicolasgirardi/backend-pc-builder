@@ -104,7 +104,7 @@ class PC:
             ram_speed=self.ram.speed,
             storage_capacity=self.storage.capacity,
             storage_speed=self.storage.speed,
-            price= 1 + (self.price*10 // budget),
+            price= 1 + (self.price*20 // budget),
         )
     def to_pc_build(self, score) -> PcBuild:
         return PcBuild(
@@ -185,7 +185,7 @@ class BudgetPc:
             ram_speed=self.ram.speed,
             storage_capacity=self.storage.capacity,
             storage_speed=self.storage.speed,
-            price= 1 + (self.price*10 // budget),
+            price= 1 + (self.price*20 // budget),
         )
     def to_pc_build(self, score) -> PcBuild:
         return PcBuild(
