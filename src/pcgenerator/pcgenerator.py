@@ -43,6 +43,8 @@ class PCGenerator:
                             continue
                         price4 = price3 + ram.price
                         for gpu in self.gpus:
+                            if "Intel ARC" in gpu.model and cpu.general_performance < 5:
+                                continue
                             if price4 + gpu.price > budget:
                                 continue
                             price5 = price4 + gpu.price
